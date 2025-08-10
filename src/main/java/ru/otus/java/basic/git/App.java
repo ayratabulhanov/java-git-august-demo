@@ -17,7 +17,6 @@ public class App {
     public static void drawSquare() {
         System.out.println("AI+");
         System.out.println("----");
-        System.out.println("- AI -");
         System.out.println("-  -");
         System.out.println("----");
         byte m = 127;
