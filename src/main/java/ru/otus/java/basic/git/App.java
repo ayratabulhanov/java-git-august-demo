@@ -19,6 +19,8 @@ public class App {
         System.out.println("-  -");
         System.out.println("-  -");
         System.out.println("----");
+        byte m = 127;
+        System.out.println(m);
 
     }
 }
