@@ -12,6 +12,7 @@ public class App {
         System.out.println(a);
         System.out.println(1);
         System.out.println(2);
+        JFrame frame = new JFrame (title: "DEMO");
     }
 
     public static void drawSquare() {
