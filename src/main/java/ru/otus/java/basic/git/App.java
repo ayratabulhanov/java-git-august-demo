@@ -10,6 +10,8 @@ public class App {
         System.out.println(2);
         int a = 10;
         System.out.println(a);
+        System.out.println(1);
+        System.out.println(2);
     }
 
     public static void drawSquare() {
