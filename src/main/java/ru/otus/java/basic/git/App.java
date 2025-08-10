@@ -26,6 +26,7 @@ public class App {
         System.out.println(m);
         System.out.println("AI+");
         System.out.println("AI_new");
+        System.out.println("+++AI_new+++");
 
 
     }
